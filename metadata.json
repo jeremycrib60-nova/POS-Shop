@@ -1,0 +1,6 @@
+{
+  "name": "PuntoVenta Pro",
+  "description": "Sistema PWA autónomo de Punto de Venta (POS) e Inventario minorista para escritorio Windows 10 y móvil Android.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
